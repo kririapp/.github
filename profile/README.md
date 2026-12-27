@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://kriri.app/apple-touch-icon.png" alt="Kriri logo" width="96" height="96">
+  <img src="../assets/logo.png" alt="Kriri logo" width="96" height="96">
 </p>
 
 <h1 align="center">Kriri</h1>
