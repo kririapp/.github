@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/logo.png" alt="Kriri logo" width="96" height="96">
+  <img src="../assets/kriri-logo-curved.png" alt="Kriri logo" width="96" height="96">
 </p>
 
 <h1 align="center">Kriri</h1>
